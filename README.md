@@ -1,5 +1,7 @@
 # Programação Orientada a Objetos
 
+[![Testes](https://github.com/ZaionLuz/ProjetoCartolaNBA/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/ZaionLuz/ProjetoCartolaNBA/actions/workflows/tests.yml)
+
 Trabalhos da disciplina **Programação Orientada a Objetos**, em Python.
 
 ## Projeto principal: Basketball Simulator Pro
